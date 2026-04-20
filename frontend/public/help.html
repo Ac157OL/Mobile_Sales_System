@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>手机销售管理系统</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f7fa;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 4px;
+            box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #409EFF;
+        }
+
+        .step {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #dcdfe6;
+            border-radius: 4px;
+        }
+
+        .step h3 {
+            margin-top: 0;
+            color: #409EFF;
+        }
+
+        pre {
+            background-color: #f5f7fa;
+            padding: 10px;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+
+        .error {
+            color: #f56c6c;
+            font-weight: bold;
+        }
+
+        .success {
+            color: #67c23a;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>手机销售管理系统</h1>
+        <div class="step">
+            <h3>项目启动指南</h3>
+            <p>如果您看到此页面，说明项目可能需要额外设置。请按以下步骤操作：</p>
+        </div>
+
+        <div class="step">
+            <h3>1. 设置后端环境</h3>
+            <pre>
+# 安装所需的Python包
+sudo apt install python3-venv python3-full
+
+# 进入后端目录
+cd backend
+
+# 创建并激活虚拟环境
+python3 -m venv venv
+source venv/bin/activate
+
+# 安装依赖
+pip install -r requirements.txt
+
+# 启动后端
+python app.py
+      </pre>
+        </div>
+
+        <div class="step">
+            <h3>2. 设置前端环境</h3>
+            <pre>
+# 安装Node.js和npm
+sudo apt install nodejs npm
+
+# 进入前端目录
+cd frontend
+
+# 安装依赖
+npm install
+
+# 启动开发服务器
+npm run serve
+      </pre>
+        </div>
+
+        <div class="step">
+            <h3>3. 数据库设置</h3>
+            <p>请确保OpenGauss数据库已正确设置并运行：</p>
+            <pre>
+# 运行OpenGauss容器
+docker run --name opengauss --privileged=true -d -e GS_PASSWORD=Abcd@1234 -p 8888:5432 opengauss:7.0.0-rc1
+
+# 登录并执行SQL脚本
+docker exec -it opengauss bash -c "su - omm -c 'gsql -d postgres -p 5432'"
+      </pre>
+        </div>
+
+        <div class="step">
+            <h3>4. 登录系统</h3>
+            <p>系统启动后，使用以下凭据登录：</p>
+            <ul>
+                <li>用户名: <strong>admin</strong></li>
+                <li>密码: <strong>admin123</strong></li>
+            </ul>
+            <p>或者</p>
+            <ul>
+                <li>用户名: <strong>user</strong></li>
+                <li>密码: <strong>user123</strong></li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3>需要帮助？</h3>
+            <p>如果遇到问题，请查看项目中的README.md文件获取详细说明。</p>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,14 @@
+INFO:db:数据库连接池初始化成功
+ * Serving Flask app 'app'
+ * Debug mode: on
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.19.192.125:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+INFO:db:数据库连接池初始化成功
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 795-426-962
+INFO:werkzeug:127.0.0.1 - - [16/Jun/2025 14:34:53] "OPTIONS /api/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [16/Jun/2025 14:34:54] "[35m[1mPOST /api/login HTTP/1.1[0m" 500 -
